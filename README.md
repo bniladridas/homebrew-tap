@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bniladridas/homebrew-kit/main/.github/assets/thumbnail.png" alt="homebrew-kit" width="100%">
+</p>
+
 # homebrew-kit
 
 Homebrew tap for [Kit](https://github.com/bniladridas/kit).
