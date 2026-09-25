@@ -5,7 +5,7 @@
 
 # homebrew-kit
 
-Homebrew tap for [Kit](https://github.com/bniladridas/kit).
+Homebrew tap for [Kit](https://github.com/coccinella-labs/kit).
 
 ```bash
 brew tap bniladridas/kit
