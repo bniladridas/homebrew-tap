@@ -9,9 +9,11 @@ Homebrew tap for the [Kit](https://github.com/coccinella-labs/go-kit) CLI.
 ## Install
 
 ```bash
-brew tap coccinella-labs/homebrew-kit
-brew install kit
+brew tap coccinella-labs/kit
+brew install coccinella-labs/kit/kit
 ```
+
+Use the fully-qualified `coccinella-labs/kit/kit` so Homebrew resolves this formula unambiguously.
 
 ## Formula
 
